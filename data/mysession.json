@@ -1,0 +1,41 @@
+{
+  "tables": {
+    "users": {
+      "schema": [
+        [
+          "id",
+          "INTEGER"
+        ],
+        [
+          "name",
+          "TEXT"
+        ],
+        [
+          "salary",
+          "INTEGER"
+        ]
+      ],
+      "pk": "id",
+      "fks": [],
+      "data": [
+        {
+          "id": "NULL",
+          "name": " 'Alice'",
+          "salary": " 50000"
+        }
+      ],
+      "nextId": 1
+    }
+  },
+  "triggers": [],
+  "users": [
+    [
+      "root",
+      {
+        "username": "root",
+        "password": "root",
+        "role": "root"
+      }
+    ]
+  ]
+}
